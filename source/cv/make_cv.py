@@ -83,7 +83,7 @@ story += section("Experience")
 story += entry("Graduate Research Assistant, Washington State University", "2025 – Present")
 story += bullets([
     "Designed <b>FedBiC</b>, a federated bilevel method where each client’s lower-level problem has its own constraints; "
-    "proved convergence under partial client participation (under review, ICLR 2027).",
+    "proved convergence under partial client participation (accepted at ICLR 2027).",
     "Reformulated the nested problem as a single-level penalized one solved with gradient steps; the server receives only "
     "upper-level gradients, so client data stays local.",
     "Implemented experiments in Python, including fairness-constrained learning, against FedNest, SimFBO, FedBiOAcc "
@@ -98,7 +98,7 @@ story += bullets([
 
 story += section("Publications")
 story += bullets([
-    "<b>FedBiC: Federated Bilevel Constrained Optimization.</b> Under review at ICLR 2027.",
+    "<b>FedBiC: Federated Bilevel Constrained Optimization.</b> ICLR 2027.",
     "<b>An Interpretable Diagnosis of Retinal Diseases Using Vision Transformer and Grad-CAM.</b> IEEE ECCE 2025.",
 ])
 
