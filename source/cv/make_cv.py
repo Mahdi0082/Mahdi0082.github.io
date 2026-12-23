@@ -72,7 +72,7 @@ story += [Paragraph("Mahdi Hasan Bhuiyan", name_s),
                     "recommendation. Proficient in Python and seeking a Summer 2027 internship.", body_s)]
 
 story += section("Education")
-story += [KeepTogether(entry("Washington State University, Pullman, WA", "2025 – 2030 (expected)",
+story += [KeepTogether(entry("Washington State University, Pullman, WA", "2025 – Aug 2030 (expected)",
                              "Ph.D. in Computer Science &nbsp;·&nbsp; CGPA 3.90 / 4.00 &nbsp;·&nbsp; Advisor: Dr. Xuanyu Cao")),
           Paragraph("Coursework: Computer Vision, Reinforcement Learning, Computational Optimization, Data Science", muted_s),
           Spacer(1, 5),
