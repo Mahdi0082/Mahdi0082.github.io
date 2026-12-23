@@ -69,11 +69,11 @@ story += [Paragraph("Mahdi Hasan Bhuiyan", name_s),
                     ' &nbsp;·&nbsp; <link href="https://scholar.google.com/citations?user=PoWDRyIAAAAJ&amp;hl=en"><u>Scholar</u></link>', contact_s),
           Spacer(1, 6),
           Paragraph("ML researcher in federated and decentralized bilevel optimization, with applied projects in medical imaging and "
-                    "recommendation. Proficient in Python; seeking a Summer 2027 internship.", body_s)]
+                    "recommendation. Proficient in Python and seeking a Summer 2027 internship.", body_s)]
 
 story += section("Education")
 story += [KeepTogether(entry("Washington State University, Pullman, WA", "2025 – 2030 (expected)",
-                             "Ph.D. in Computer Science &nbsp;·&nbsp; CGPA 3.87 / 4.00 &nbsp;·&nbsp; Advisor: Dr. Xuanyu Cao")),
+                             "Ph.D. in Computer Science &nbsp;·&nbsp; CGPA 3.90 / 4.00 &nbsp;·&nbsp; Advisor: Dr. Xuanyu Cao")),
           Paragraph("Coursework: Computer Vision, Reinforcement Learning, Computational Optimization, Data Science", muted_s),
           Spacer(1, 5),
           KeepTogether(entry("BRAC University, Dhaka, Bangladesh", "2020 – 2024",
@@ -82,18 +82,19 @@ story += [KeepTogether(entry("Washington State University, Pullman, WA", "2025 �
 story += section("Experience")
 story += entry("Graduate Research Assistant, Washington State University", "2025 – Present")
 story += bullets([
-    "Designed <b>FedBiC</b>, a federated bilevel method where each client’s lower-level problem has its own constraints; "
+    "Designed <b>FedBiC</b>, a federated bilevel method where each client’s lower-level problem has its own constraints, and "
     "proved convergence under partial client participation (accepted at ICLR 2027).",
-    "Reformulated the nested problem as a single-level penalized one solved with gradient steps; the server receives only "
+    "Reformulated the nested problem as a single-level penalized one solved with gradient steps. The server receives only "
     "upper-level gradients, so client data stays local.",
     "Implemented experiments in Python, including fairness-constrained learning, against FedNest, SimFBO, FedBiOAcc "
     "and centralized BiC-GAFFA.",
-    "Developing <b>DS-BiC</b>, a decentralized stochastic extension for peer-to-peer networks.",
+    "Developing <b>DS-BiC</b>, a decentralized stochastic extension for peer-to-peer networks (manuscript in preparation).",
 ])
 story += [Spacer(1, 3)]
-story += entry("Teaching Assistant, CptS 423 and CptS 484, WSU", "Fall 2026")
+story += entry("Teaching Assistant, Washington State University", "Fall 2026 – Spring 2027")
 story += bullets([
-    "Grade reports and give written feedback in Software Design Project II and Software Requirements.",
+    "Fall 2026: CptS 423 Software Design Project II and CptS 484 Software Requirements. Grade reports and give written feedback.",
+    "Spring 2027: CptS 487 Software Design and Architecture.",
 ])
 
 story += section("Publications")
@@ -105,8 +106,8 @@ story += bullets([
 story += section("Projects")
 projects = [
     ("Diabetic Retinopathy Screening with Confidence-Based Referral", "Fall 2026",
-     "Team project, CPT S 541 Computer Vision. Trained on APTOS 2019; low-confidence cases are referred to a specialist; "
-     "evaluated on Messidor-2 without retraining."),
+     "Team project, CPT S 541 Computer Vision. Trained on APTOS 2019. Low-confidence cases are referred to a specialist and "
+     "the model is evaluated on Messidor-2 without retraining."),
     ("H&amp;M Personalized Fashion Recommendations", "Fall 2026",
      "Team project, data science course. Predicts each customer’s next purchases from H&amp;M’s Kaggle data."),
     ("Stock Forecasting with News Sentiment", "",
